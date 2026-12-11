@@ -1,0 +1,24 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='950' height='560' viewBox='0 0 950 560'>
+<rect width='100%' height='100%' fill='white'/>
+<text x='30' y='35' font-size='22'>Speedup Greedy (n=500)</text>
+<line x1='90' y1='470' x2='900' y2='470' stroke='black'/>
+<line x1='90' y1='80' x2='90' y2='470' stroke='black'/>
+<text x='420' y='535' font-size='15'>Nombre de threads</text>
+<text x='18' y='280' transform='rotate(-90 18 280)' font-size='15'>Speedup</text>
+<polyline fill='none' stroke='#2463a6' stroke-width='3' points='120.0,448.7 366.7,449.6 613.3,449.8 860.0,449.8 '/>
+<circle cx='120.0' cy='448.7' r='4' fill='#2463a6'/>
+<circle cx='366.7' cy='449.6' r='4' fill='#2463a6'/>
+<circle cx='613.3' cy='449.8' r='4' fill='#2463a6'/>
+<circle cx='860.0' cy='449.8' r='4' fill='#2463a6'/>
+<text x='650' y='65' fill='#2463a6' font-size='13'>Speedup mesure</text>
+<polyline fill='none' stroke='#16834a' stroke-width='3' points='120.0,407.5 366.7,365.0 613.3,280.0 860.0,110.0 '/>
+<circle cx='120.0' cy='407.5' r='4' fill='#16834a'/>
+<circle cx='366.7' cy='365.0' r='4' fill='#16834a'/>
+<circle cx='613.3' cy='280.0' r='4' fill='#16834a'/>
+<circle cx='860.0' cy='110.0' r='4' fill='#16834a'/>
+<text x='650' y='83' fill='#16834a' font-size='13'>Ideal p</text>
+<text x='120.0' y='490' text-anchor='middle' font-size='12'>1</text>
+<text x='366.7' y='490' text-anchor='middle' font-size='12'>2</text>
+<text x='613.3' y='490' text-anchor='middle' font-size='12'>4</text>
+<text x='860.0' y='490' text-anchor='middle' font-size='12'>8</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='950' height='560' viewBox='0 0 950 560'>
+<rect width='100%' height='100%' fill='white'/>
+<text x='30' y='35' font-size='22'>Temps moyen selon la taille du graphe (p=1)</text>
+<line x1='90' y1='470' x2='900' y2='470' stroke='black'/>
+<line x1='90' y1='80' x2='90' y2='470' stroke='black'/>
+<text x='420' y='535' font-size='15'>Nombre de sommets</text>
+<text x='18' y='280' transform='rotate(-90 18 280)' font-size='15'>Temps (secondes)</text>
+<polyline fill='none' stroke='#2463a6' stroke-width='3' points='120.0,450.0 243.3,450.0 366.7,450.0 490.0,450.0 613.3,449.7 736.7,446.4 860.0,439.9 '/>
+<circle cx='120.0' cy='450.0' r='4' fill='#2463a6'/>
+<circle cx='243.3' cy='450.0' r='4' fill='#2463a6'/>
+<circle cx='366.7' cy='450.0' r='4' fill='#2463a6'/>
+<circle cx='490.0' cy='450.0' r='4' fill='#2463a6'/>
+<circle cx='613.3' cy='449.7' r='4' fill='#2463a6'/>
+<circle cx='736.7' cy='446.4' r='4' fill='#2463a6'/>
+<circle cx='860.0' cy='439.9' r='4' fill='#2463a6'/>
+<text x='650' y='65' fill='#2463a6' font-size='13'>Greedy sequentiel</text>
+<polyline fill='none' stroke='#16834a' stroke-width='3' points='120.0,449.6 243.3,449.2 366.7,447.9 490.0,439.3 613.3,424.6 736.7,282.2 860.0,110.0 '/>
+<circle cx='120.0' cy='449.6' r='4' fill='#16834a'/>
+<circle cx='243.3' cy='449.2' r='4' fill='#16834a'/>
+<circle cx='366.7' cy='447.9' r='4' fill='#16834a'/>
+<circle cx='490.0' cy='439.3' r='4' fill='#16834a'/>
+<circle cx='613.3' cy='424.6' r='4' fill='#16834a'/>
+<circle cx='736.7' cy='282.2' r='4' fill='#16834a'/>
+<circle cx='860.0' cy='110.0' r='4' fill='#16834a'/>
+<text x='650' y='83' fill='#16834a' font-size='13'>Greedy OpenMP p=1</text>
+<text x='120.0' y='490' text-anchor='middle' font-size='12'>5</text>
+<text x='243.3' y='490' text-anchor='middle' font-size='12'>10</text>
+<text x='366.7' y='490' text-anchor='middle' font-size='12'>20</text>
+<text x='490.0' y='490' text-anchor='middle' font-size='12'>50</text>
+<text x='613.3' y='490' text-anchor='middle' font-size='12'>100</text>
+<text x='736.7' y='490' text-anchor='middle' font-size='12'>300</text>
+<text x='860.0' y='490' text-anchor='middle' font-size='12'>500</text>
+</svg>
